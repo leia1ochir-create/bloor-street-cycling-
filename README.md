@@ -7,6 +7,6 @@ This is a group project I made with Maggie Aubrey-Bassler and Tala Chek Ateia at
 
 **My role:** I prepared all the data for the analysis in ArcGIS Pro. I created the zones along Bloor Street and estimated census variables, such as population and income, for each zone using areal interpolation.
 
-![Cycling ratio at each intersection](map2.png)
+![Cycling ratio at each intersection](map2.jpg)
 
 ![Three types of neighbourhoods](map3.png)
