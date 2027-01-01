@@ -9,4 +9,4 @@ This is a group project I made with Maggie Aubrey-Bassler and Tala Chek Ateia at
 
 ![Cycling ratio at each intersection](map2.jpg)
 
-![Three types of neighbourhoods](map3.png)
+![Three types of neighbourhoods](map3.jpg)
